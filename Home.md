@@ -1,1 +1,5 @@
-Welcome to the passport-oauth wiki!
+Welcome to the Passport-OAuth wiki!
+
+## Maintainers
+
+[[How To Deliver a Release]]
